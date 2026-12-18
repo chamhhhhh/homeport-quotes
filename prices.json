@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:46:35.585Z",
+  "updated": "2026-12-18T19:43:57.696Z",
   "source": "eastmoney",
   "prices": {
     "159841": {
@@ -100,11 +100,11 @@
     },
     "USDT": {
       "name": "USDT≈USD/CNH",
-      "price": 6.7105
+      "price": 6.7097
     },
     "HKD": {
       "name": "港币汇率(CNY)",
-      "price": 0.8564
+      "price": 0.8565
     }
   },
   "funds": {

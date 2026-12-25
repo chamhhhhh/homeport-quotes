@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T14:41:49.885Z",
-  "source": "eastmoney",
+  "updated": "2026-12-25T20:31:17.405Z",
+  "source": "tencent",
   "prices": {
     "159841": {
       "name": "证券ETF天弘",
@@ -100,7 +100,7 @@
     },
     "USDT": {
       "name": "USDT≈USD/CNH",
-      "price": 6.6844
+      "price": 6.6842
     },
     "HKD": {
       "name": "港币汇率(CNY)",
